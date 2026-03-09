@@ -1,0 +1,2 @@
+-Binary and Decimal representation
+   -It is a form of binary encoding where each digit in a decimal is represented in the form of bits
